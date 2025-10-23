@@ -1,0 +1,49 @@
+* {
+  font-family: "JetBrains Mono Nerd Font", monospace;
+  font-size: 13px;
+  background: none;
+  border-color: #64c8dc;
+  color: #000000;
+}
+
+#clock,
+#custom-themes,
+#memory,
+#tray,
+#pulseaudio,
+#battery,
+#cpu,
+#network,
+#custom-vpn {
+  color: #71ab23;
+  padding: 0 12px;
+  border-width: 2px;
+  border-style: solid;
+  background-color: #003c8c;
+  border-color: #64c8dc;
+  border-radius: 6px;
+}
+
+#clock {
+  background-color: #0050a0;
+  color: #fbb905;
+}
+
+#custom-vpn {
+  background-color: #0064b4;
+  color: #ffffff;
+  border-color: #64c8dc;
+  box-shadow: 0 0 5px #64c8dc;
+}
+
+#custom-logout {
+  padding: 0 12px;
+  color: #ffffff;
+  background-color: #d55e0f;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #fbb905;
+  border-radius: 6px;
+  box-shadow: 0 0 4px #fbb905;
+}
+

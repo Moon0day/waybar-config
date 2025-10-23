@@ -1,0 +1,128 @@
+* {
+  font-family: "JetBrains Mono Nerd Font", monospace;
+  font-size: 13px;
+  background: none;
+  border-color: #FFFFFF;
+  color: #000000;
+}
+
+#clock {
+  color: #FFFFFF;
+  padding: 0 12px;
+  border-width: 2px;
+  border-style: solid;
+  background-color: #000000;
+  border-color: #FFFFFF;
+  border-radius: 6px;
+}
+
+#custom-themes {
+  color: #FFFFFF;
+  padding: 0 12px;
+  border-width: 2px;
+  border-style: solid;
+  background-color: #000000;
+  border-color: #FFFFFF;
+  border-radius: 6px;
+}
+
+#memory {
+  padding: 0 10px;
+  color: #FFFFFF;
+  border-width: 2px;
+  border-style: solid;
+  background-color: #000000;
+  border-color: #FFFFFF;
+  border-radius: 6px;
+}
+
+#tray {
+  padding: 0 10px;
+  border-width: 2px;
+  border-style: solid;
+  color: #FFFFFF;
+  background-color: #000000;
+  border-color: #FFFFFF;
+  border-radius: 6px;
+}
+
+#pulseaudio {
+  padding: 0 10px;
+  color: #FFFFFF;
+  border-width: 2px;
+  border-style: solid;
+  background-color: #000000;
+  border-color: #FFFFFF;
+  border-radius: 6px;
+  border: 6px
+}
+
+#battery {
+  padding: 0 10px;
+  color: #FFFFFF;
+  border-width: 2px;
+  border-style: solid;
+  background-color: #000000;
+  border-color: #FFFFFF;
+  border-radius: 6px;
+  border: 6px
+}
+#cpu {
+  padding: 0 10px;
+  color: #FFFFFF;
+  background-color: #000000;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #FFFFFF;
+  border-radius: 6px;
+  }
+
+#network {
+  padding: 0 10px;
+  color: #FFFFFF;
+  background-color: #000000;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #FFFFFF;
+  border-radius: 6px;
+}
+
+#custom-logout {
+  padding: 0 10px;
+  color: #000000;
+  border-width: 2px;
+  border-style: solid;
+  background-color: #DC143C;
+  border: 6px;
+  border-color:  #AAF0D1;
+  border-radius: 6px;
+}
+
+#custom-vpn {
+  padding: 0 10px;
+  color: #FFFFFF;
+  border-width: 2px;
+  border-style: solid;
+  background-color: #000000;
+  border-color: @primary;
+  border-radius: 6px;
+}
+
+#workspaces button {
+  color: #000000;
+}
+#workspaces button.active {
+  color: @primary;
+}
+#workspaces button.urgent {
+  color: #FFFFFF;
+  background: #000000;
+  border-radius: 10px;
+}
+#workspaces button:hover {
+  background: #FFFFFF;
+  color: #FFFFFF;
+  border-color: #000000;
+  border-radius: 10px;
+}
+

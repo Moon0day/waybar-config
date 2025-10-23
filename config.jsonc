@@ -1,0 +1,81 @@
+{
+  "layers": "top",
+  "fixed-center": true,
+  "passthrough": false,
+  "spacing": 10,
+  "modules-left": [
+    "custom/menu",
+    "network",
+    "custom/logout",
+    "tray",
+  ],
+  "modules-center": [
+    "hyprland/workspaces",
+    "custom/themes",
+  ],
+  "modules-right": [
+    "custom/vpn",
+    "cpu",
+    "clock",
+    "pulseaudio",
+    "battery",
+    "memory"
+  ],
+   "battery": {
+        "states": {
+            "good": 80,
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{capacity}% {icon}",
+        "format-full": "{capacity}% {icon}",
+        "format-charging": "{capacity}% ",
+        "format-plugged": "{capacity}% ",
+        "format-alt": "{time} {icon}",
+        "format-icons": ["", "", "", "", ""]
+    },
+  "custom/logout": {
+    "format": "⏻",
+    "on-click": "wlogout"
+  },
+  "cpu": {
+    "format": "  {usage}%"
+  },
+ 
+  "memory": {
+    "format": "  {}%"
+  }, 
+  "custom/vpn": {
+    "format": "󰖂 vpn",
+    "on-click": "mullvad-vpn"
+  },
+   "battery": {
+        "states": {
+            "good": 80,
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{capacity}% {icon}",
+        "format-full": "{capacity}% {icon}",
+        "format-charging": "{capacity}% ",
+        "format-plugged": "{capacity}% ",
+        "format-alt": "{time} {icon}",
+        "format-icons": ["", "", "", "", ""]
+    },
+
+  "network": {
+        "format-wifi": "{signalStrength}% ",
+        "format-ethernet": "Connected ",
+        "tooltip-format": "{ifname} via {gwaddr} ",
+        "format-linked": "{ifname} (No IP) ",
+        "format-disconnected": "Disconnected ⚠",
+        "format-alt": "{ifname}: {ipaddr}/{cidr}",
+        "on-click-right": "nm-connection-editor"
+  },
+
+  "custom/themes": {
+    "format": "󰍜",
+    "on-click": "~/.config/waybar/scripts/themes.sh"
+  }, 
+}
+
